@@ -2,6 +2,8 @@
 
 A small program for an `ESP32-WROOM-32` board. It reads the water sensors on the van's two tanks, two temperature probes and the 12 V battery, and broadcasts the results over Bluetooth in the open [BTHome](https://bthome.io/format/) format. It never connects to anything, so Femto only listens.
 
+See the [12 V battery monitor hardware guide](HARDWARE.md) for the campervan parts list, wiring and shunt calibration.
+
 It has two modes:
 
 | Mode | Blue light | What it broadcasts |
